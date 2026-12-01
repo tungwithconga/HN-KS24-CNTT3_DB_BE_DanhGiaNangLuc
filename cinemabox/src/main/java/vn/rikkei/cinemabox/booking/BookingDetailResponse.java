@@ -66,4 +66,11 @@ public class BookingDetailResponse {
     public void setStatus(String status) {
         this.status = status;
     }
+
+    public void setShowtimeStartTime(LocalDateTime startTime) {
+        this.startTime = startTime;
+    }
+
+    public void setCustomerEmail(String email) {
+    }
 }
